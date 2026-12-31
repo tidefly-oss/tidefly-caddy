@@ -1,3 +1,5 @@
+> **This repository has moved.** Tidefly is now developed in [codifystudios/tidefly](https://github.com/codifystudios/tidefly). This repository is archived and no longer maintained.
+
 # tidefly-caddy
 
 Custom [Caddy](https://caddyserver.com) build for [Tidefly](https://github.com/tidefly-oss/tidefly) — includes plugins required for automatic HTTPS, TCP proxying, and rate limiting.
